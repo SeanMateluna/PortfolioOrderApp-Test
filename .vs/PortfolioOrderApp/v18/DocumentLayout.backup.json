@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\infrastructure\\complianceauditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\infrastructure\\complianceauditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\portfolioorderapp.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\portfolioorderapp.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\controllers\\orderticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\controllers\\orderticketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\services\\orderticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\services\\orderticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\infrastructure\\compliancetracemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\infrastructure\\compliancetracemiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\controllers\\depositscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\controllers\\depositscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\services\\depositrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\services\\depositrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\models\\depositrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\models\\depositrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\views\\deposits\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\views\\deposits\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\views\\orderticket\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\views\\orderticket\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\services\\instrumentcatalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\services\\instrumentcatalogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\controllers\\instrumentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\controllers\\instrumentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\models\\orderline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\models\\orderline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\views\\instruments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\views\\instruments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|c:\\trabajo\\portfolioorderapp-prueba-tecnica\\portfolioorderapp-test\\models\\instrument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE56D9D9-7C3D-4D90-A18C-14043D6AEED9}|PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj|solutionrelative:portfolioorderapp-test\\models\\instrument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ComplianceAuditLogger.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Infrastructure\\ComplianceAuditLogger.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Infrastructure\\ComplianceAuditLogger.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Infrastructure\\ComplianceAuditLogger.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Infrastructure\\ComplianceAuditLogger.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T07:29:02.774Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderTicketService.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Services\\OrderTicketService.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Services\\OrderTicketService.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Services\\OrderTicketService.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Services\\OrderTicketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T07:25:43.356Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderTicketController.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Controllers\\OrderTicketController.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Controllers\\OrderTicketController.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Controllers\\OrderTicketController.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Controllers\\OrderTicketController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T07:31:34.307Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PortfolioOrderApp.Test",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\PortfolioOrderApp.Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-01T09:30:23.884Z",
+              "EditorCaption": "",
+              "OwnerCaption": "PortfolioOrderApp.Test"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ComplianceTraceMiddleware.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Infrastructure\\ComplianceTraceMiddleware.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Infrastructure\\ComplianceTraceMiddleware.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Infrastructure\\ComplianceTraceMiddleware.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Infrastructure\\ComplianceTraceMiddleware.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T08:13:27.391Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Program.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Program.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Program.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:53:06.79Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DepositRequestService.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Services\\DepositRequestService.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Services\\DepositRequestService.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Services\\DepositRequestService.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Services\\DepositRequestService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAMwBIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T08:51:18.432Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\OrderTicket\\Index.cshtml",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Views\\OrderTicket\\Index.cshtml",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\OrderTicket\\Index.cshtml",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Views\\OrderTicket\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-01T08:30:13.554Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "InstrumentCatalogService.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Services\\InstrumentCatalogService.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Services\\InstrumentCatalogService.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Services\\InstrumentCatalogService.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Services\\InstrumentCatalogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T07:09:38.509Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\Deposits\\Index.cshtml",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Views\\Deposits\\Index.cshtml",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\Deposits\\Index.cshtml",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Views\\Deposits\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-01T09:24:29.05Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepositsController.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Controllers\\DepositsController.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Controllers\\DepositsController.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Controllers\\DepositsController.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Controllers\\DepositsController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T08:54:26.123Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DepositRequest.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Models\\DepositRequest.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Models\\DepositRequest.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Models\\DepositRequest.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Models\\DepositRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T08:51:54.618Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "InstrumentsController.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Controllers\\InstrumentsController.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Controllers\\InstrumentsController.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Controllers\\InstrumentsController.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Controllers\\InstrumentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:51:52.477Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T07:58:52.5Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-01T09:25:31.306Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-01T08:37:50.341Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderLine.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Models\\OrderLine.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Models\\OrderLine.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Models\\OrderLine.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Models\\OrderLine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T07:24:46.493Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-01T08:37:26.779Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\Instruments\\Index.cshtml",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Views\\Instruments\\Index.cshtml",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Views\\Instruments\\Index.cshtml",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Views\\Instruments\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-01T07:10:03.884Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Instrument.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Models\\Instrument.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Models\\Instrument.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Models\\Instrument.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Models\\Instrument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T07:07:36.816Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "PortfolioOrderApp-Test\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Trabajo\\PortfolioOrderApp-prueba-tecnica\\PortfolioOrderApp-Test\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "PortfolioOrderApp-Test\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T07:58:12.478Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
